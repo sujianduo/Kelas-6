@@ -3,25 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>考试模拟练习 | 趣味闯关</title>
+    <title>考试模拟练习 | 趣味闯关 - Kelas 6 Bab 4</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            /* 系统优先字体，适应手机/电脑，保证可读性 */
             font-family: system-ui, 'Segoe UI', 'Poppins', 'Roboto', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
         }
 
         body {
-            /* 统一浅蓝色背景整体氛围，从柔和的天蓝到通透的水蓝 */
             background: linear-gradient(135deg, #c2e0ff 0%, #b3d9ff 100%);
             min-height: 100vh;
             padding: 30px 20px;
             position: relative;
         }
 
-        /* 装饰光晕元素，依然保持浅蓝氛围 */
         body::before {
             content: "";
             position: fixed;
@@ -48,11 +45,10 @@
             z-index: 0;
         }
 
-        /* 主卡片容器为浅蓝白色调，保证在统一蓝色背景中仍有层次感且舒适 */
         .container {
             max-width: 950px;
             margin: 0 auto;
-            background: #eef6fe;   /* 浅蓝底色，与body背景协奏但更亮 */
+            background: #eef6fe;
             backdrop-filter: blur(2px);
             border-radius: 48px;
             box-shadow: 0 25px 50px -12px rgba(0, 40, 70, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.7) inset;
@@ -111,7 +107,6 @@
             background: none;
         }
 
-        /* 进度条 */
         .progress-bar {
             height: 10px;
             background-color: #cae4f5;
@@ -129,7 +124,6 @@
             box-shadow: 0 0 6px #7bdaa4;
         }
 
-        /* 题目卡片：半透白，保持清爽 */
         .question {
             margin-bottom: 28px;
             padding: 22px 24px;
@@ -232,7 +226,6 @@
             font-weight: bold;
         }
 
-        /* 按钮组 */
         .controls {
             display: flex;
             justify-content: center;
@@ -274,7 +267,6 @@
             box-shadow: 0 6px 14px rgba(0,0,0,0.05);
         }
 
-        /* 结果面板调整为轻柔蓝色背景 */
         .result {
             text-align: center;
             padding: 32px 28px;
@@ -336,7 +328,6 @@
             color: #146b3a;
         }
 
-        /* 完全响应式 + 字体自适应增强 */
         @media (max-width: 650px) {
             .container {
                 padding: 20px 18px;
@@ -366,7 +357,6 @@
             }
         }
 
-        /* 确保所有文字在任何设备上都清晰可读 */
         .fineprint {
             text-align: center;
             margin-top: 25px;
@@ -381,7 +371,6 @@
         .option {
             word-break: break-word;
         }
-        /* 针对可能的小字号加强 */
         @media (max-width: 480px) {
             .option {
                 font-size: 0.85rem;
@@ -400,7 +389,7 @@
 <div class="container">
     <img src="SD.png" alt="logo sekolah" class="logo" onerror="this.style.display='none'">
 	
-    <div style="text-align: center;"><h2>✨Soal Latihan Sumatif Informatika Kelas VI Semester 1 Bab. 3✨</h2></div>
+    <div style="text-align: center;"><h2>✨Soal Latihan Sumatif Informatika Kelas VI Semester 1 Bab. 4✨</h2></div>
 
     <div class="left-title">🎯 选择题 Pilihan Ganda</div>
 
@@ -428,36 +417,38 @@
 </div>
 
 <script>
-    // ---------- 原始题库，全面包含  年级知识点 ----------
     const rawQuestions = [
-		{id:1,text:"Kumpulan perangkat komputer yang saling berhubungan untuk menjalankan tugas yang menggunakan komputer disebut ....", options:["sistem komputer","sistem operasi","jaringan komputer","antarmuka komputer"],correct:0},
-		{id:2,text:"Bagian utama dari sistem komputer terdiri dari ....", options:["hardware, software, brainware","hardware, sistem, user","hardcopy, softcopy, sistem","hardcopy, hardware, brainware"],correct:0},
-		{id:3,text:"Software atau perangkat lunak berdasarkan fungsinya terbagi menjadi tiga, yaitu ....", options:["system software, utility software, dan application software","hardware, system software, user software","hardcopy, softcopy software, system software","hardcopy, hardware, brainware"],correct:0},
-		{id:4,text:"Berikut yang merupakan contoh system software atau operating system (OS) adalah ....", options:["Windows dan Linux","Windows dan Anti virus","Windows dan Firewall","Linux dan Firewall"],correct:0},
-		{id:5,text:"Untuk melihat spesifikasi komputer pada sistem operasi Windows, langkah menu yang diakses adalah ....", options:["Windows < Setting < System < About","Windows < System","Windows < About","Windows < Setting < System"],correct:0},
-		{id:6,text:"Langkah yang tepat untuk membuat folder baru pada sistem operasi Microsoft Windows adalah ....", options:["Klik kanan pada area kosong -> pilih New -> pilih Folder","Klik kiri dua kali -> pilih Delete -> pilih Folder","Klik kanan -> pilih Rename -> ketik nama folder","Tekan Ctrl + C pada keyboard -> pilih Folder"],correct:0},
-		{id:7,text:"Perangkat lunak utama yang bertugas mengendalikan seluruh sumber daya komputer serta menghubungkan hardware dengan pengguna adalah ....", options:["Sistem Operasi (Operating System)","Aplikasi Perkantoran","Peramban Web (Browser)","Antivirus"],correct:0},
-		{id:8,text:"Elemen visual pada antarmuka GUI yang berupa simbol atau gambar kecil mewakili suatu aplikasi, berkas, atau folder dinamakan ....", options:["Ikon","Cursor","Taskbar","Dekstop"],correct:0},
-		{id:9,text:"Urutan kerja dari jenis software atau perangkat lunak berdasarkan hirarki fungsinya adalah ....", options:["system software --> utility software --> application software","system software --> application software --> utility software","system software --> application software","system software --> utility software"],correct:0},
-		{id:10,text:"Berikut ini yang bukan merupakan contoh dari Sistem Operasi pada komputer maupun perangkat seluler adalah ....", options:["Microsoft Word","Microsoft Windows","macOS","Android"],correct:0},
-		{id:11,text:"Contoh sistem operasi yang umum digunakan pada perangkat komputer atau laptop adalah ....", options:["Microsoft Windows dan Linux","Android dan iOS","Google Chrome dan Mozilla Firefox","Microsoft Word dan Excel"],correct:0},
-		{id:12,text:"Wadah atau tempat penyimpanan digital yang digunakan untuk mengelompokkan beberapa berkas agar rapi dinamakan ....", options:["Folder","Drive","File","Shortcut"],correct:0},
-		{id:13,text:"Tampilan antarmuka komputer yang berbasis grafis, tombol, ikon, dan menu visual sehingga mudah digunakan oleh pengguna dinamakan ....", options:["GUI (Graphical User Interface)","CLI (Command Line Interface)","BIOS (Basic Input Output System)","API (Application Programming Interface)"],correct:0},
-		{id:14,text:"Antarmuka berbasis teks di mana pengguna harus mengetikkan perintah khusus untuk menjalankan sistem disebut antarmuka ....", options:["baris perintah (CLI/Command Line)","pengguna grafis (GUI)","suara (Voice UI)","sentuhan (Touch UI)"],correct:0},
-		{id:15,text:"Perangkat lunak yang berfungsi untuk membantu mengoptimalkan, merawat, serta mengamankan kinerja komputer (seperti antivirus dan cleaner) termasuk ke dalam kelompok ....", options:["utility software","system software","application software","hardware"],correct:0},
-		{id:16,text:"Ikon dan tombol gambar adalah ciri khas dari antarmuka komputer jenis .............", options:["GUI (Graphical User Interface)","CLI (Command Line Interface)","BIOS (Basic Input Output System)","API (Application Programming Interface)"],correct:0},
-		{id:17,text:"Perangkat lunak seperti Microsoft Word, Google Chrome, dan Mobile Legends dikategorikan ke dalam kelompok perangkat lunak .............", options:["application software","system software","utility software","user software"],correct:0},
-		{id:18,text:"Sistem operasi populer yang dikembangkan oleh perusahaan Microsoft adalah .............", options:["Windows","Linux","Android","macOS"],correct:0},
-		{id:19,text:"Tampilan halaman utama layar komputer saat pertama kali dinyalakan disebut .............", options:["Dekstop","Ikon","Cursor","Shortcut"],correct:0},
-		{id:20,text:"Sistem operasi yang paling banyak digunakan pada perangkat smartphone atau telepon pintar saat ini adalah .............", options:["Android dan iOS","Windows dan macOS","Linux dan Unix","Google Chrome dan Mozilla Firefox"],correct:0},
-		{id:21,text:"Mudah Digunakan, Tampilan Visual Menarik, dan Pengguna cukup mengklik atau menyentuh layar adalah keunggulan dari .............", options:["GUI (Graphical User Interface)","CLI (Command Line Interface)","BIOS (Basic Input Output System)","API (Application Programming Interface)"],correct:0}
+		{id:1,text:"Perangkat penting yang berfungsi sebagai jembatan utama untuk menghubungkan komputer ke internet adalah ....", options:["modem","komputer","ponsel pintar","WiFi"],correct:0},
+		{id:2,text:"WiFi merupakan perangkat jaringan komputer yang memiliki fungsi utama untuk ....", options:["menghubungkan antar perangkat tanpa kabel","menghasilkan gelombang radio komunikasi","melindungi perangkat jaringan dari malware","mengatur akses pengguna ke situs web"],correct:0},
+		{id:3,text:"Berikut ini adalah langkah praktis yang baik untuk merawat modem WiFi, kecuali ....", options:["selalu terhubung dengan listrik tanpa henti","menjaga kesejukan perangkat modem","melakukan pemeliharaan perangkat lunak berkala","melindungi modem dari benturan dan jatuh"],correct:0},
+		{id:4,text:"Tujuan utama dari pemeliharaan perangkat lunak (update software) pada modem WiFi adalah ....", options:["menjaga keamanan jaringan","mempercepat kecepatan akses internet","mengontrol akses semua pengguna","meningkatkan kualitas sinyal WiFi"],correct:0},
+		{id:5,text:"Berikut contoh penulisan subjek yang baik dan tepat saat mengirim email adalah ....", options:["Pertanyaan Mengenai Tugas Matematika","Halo","Laporan Proyek","Tolong dibaca"],correct:0},
+		{id:6,text:"Pilihan kalimat dan uraian yang baik saat menyusun isi pesan email sebaiknya bersifat ....", options:["singkat dan jelas","panjang dan rumit","cepat dan kasar","formal dan kaku"],correct:0},
+		{id:7,text:"Etika penggunaan bahasa yang tepat dalam menulis email kepada guru atau instansi resmi adalah ....", options:["menggunakan salam pembuka dan penutup yang sopan","menyertakan kalimat yang tidak terkait topik","menggunakan bahasa gaul yang tidak formal","mengabaikan tata bahasa dan ejaan yang benar"],correct:0},
+		{id:8,text:"Berikut adalah contoh data yang termasuk dalam kategori data pribadi, kecuali ....", options:["nama sekolah","nama lengkap","nama Ayah","nama Ibu"],correct:0},
+		{id:9,text:"Pengertian orang asing di media sosial yang perlu kita waspadai adalah ....", options:["individu yang tidak memiliki hubungan pribadi dengan kita","teman-teman atau keluarga yang dikenal secara pribadi","orang-orang yang bekerja di perusahaan media sosial","orang-orang yang tidak memiliki akun di media sosial"],correct:0},
+		{id:10,text:"Langkah yang tepat untuk menjaga privasi data pribadi kita saat menggunakan media sosial adalah ....", options:["mengatur pengaturan privasi untuk membatasi akses informasi","mengunggah semua informasi pribadi secara terbuka","menyebarkan data pribadi kepada siapa saja yang meminta","membagikan kata sandi akun ke teman dekat"],correct:0},
+		{id:11,text:"Fungsi utama dari Internet Service Provider (ISP) bagi pengguna jaringan adalah ....", options:["menyediakan layanan akses internet kepada pengguna","menghubungkan komputer langsung ke situs web tertentu","menerima sinyal radio tanpa kabel","memproteksi jaringan dari semua virus dunia maya"],correct:0},
+		{id:12,text:"Kerugian utama jika menggunakan kata sandi yang sama untuk beberapa akun online yang berbeda adalah ....", options:["membuat akun lebih rentan terhadap peretasan (hack)","memudahkan dalam mengingat kata sandi","meningkatkan keamanan seluruh akun online","mengurangi risiko hilangnya informasi pribadi"],correct:0},
+		{id:13,text:"Layanan jaringan Virtual Private Network (VPN) digunakan terutama untuk ....", options:["meningkatkan keamanan koneksi dan melindungi data pribadi","mempercepat kecepatan unduhan file secara bebas","mengubah tampilan fisik dari perangkat modem","menghapus virus komputer secara otomatis"],correct:0},
+		{id:14,text:"Sikap yang benar ketika menerima pesan berisi tautan (link) mencurigakan dari orang asing adalah ....", options:["mengabaikan atau menghapus pesan tersebut","langsung mengeklik tautan tersebut","membalas pesan dengan mengirimkan data diri","menyebarkan tautan tersebut ke grup sekolah"],correct:0},
+		{id:15,text:"Manfaat utama menjaga kebersihan dan sirkulasi udara di sekitar perangkat modem WiFi adalah ....", options:["mencegah perangkat menjadi terlalu panas (overheat)","membuat warna modem menjadi lebih cerah","menambah daya tampung kuota internet","mempercepat koneksi kabel LAN secara langsung"],correct:0},
+		{id:16,text:"Perangkat yang menghubungkan jaringan ke internet sekaligus menyediakan akses internet secara nirkabel (WiFi) kepada beberapa perangkat disebut ....", options:["Modem WiFi","Switch","Repeater","Hub"],correct:0},
+		{id:17,text:"Bagian email yang berfungsi untuk merangkum isi pesan secara singkat agar penerima langsung paham maksud pesan sebelum membacanya disebut ....", options:["Subjek email","Penerima","Lampiran","Isi Pesan"],correct:0},
+		{id:18,text:"Kombinasi karakter rahasia yang terdiri dari huruf kapital, huruf kecil, angka, dan simbol untuk mengamankan akun disebut ....", options:["Password","Username","Email","Domain"],correct:0},
+		{id:19,text:"Apa yang dimaksud dengan internet?", options:["Jaringan komputer global yang menghubungkan jutaan perangkat di seluruh dunia.","Jaringan komputer yang hanya menghubungkan komputer dalam satu ruangan.","Perangkat lunak untuk mengolah data dan membuat dokumen.","Alat untuk mencetak dokumen dari komputer."],correct:0},
+		{id:20,text:"Di bawah ini adalah aplikasi pesan instan (instant messaging), kecuali ....", options:["Microsoft Excel","WhatsApp","Telegram","Facebook Messenger"],correct:0},
+		{id:21,text:"Berikut ini adalah cara menjaga privasi data pribadi saat menggunakan internet, kecuali ....", options:["Membagikan alamat rumah dan nomor telepon di media sosial secara terbuka.","Menggunakan kata sandi yang kuat dan tidak mudah ditebak.","Tidak membagikan informasi pribadi kepada orang yang tidak dikenal.","Mengaktifkan verifikasi dua langkah pada akun."],correct:0},
+		{id:22,text:"Layanan jaringan yang mengenkripsi koneksi internet kita sehingga aktivitas berselancar menjadi lebih aman dan privasi terlindungi disebut ....", options:["VPN (Virtual Private Network)","DNS (Domain Name System)","HTTP (Hypertext Transfer Protocol)","FTP (File Transfer Protocol)"],correct:0},
+		{id:23,text:"Berikut ini adalah cara merawat modem WiFi secara mandiri, kecuali ....", options:["Meletakkan modem di tempat yang lembap dan terkena air.","Meletakkan modem di tempat yang memiliki sirkulasi udara baik.","Membersihkan debu pada modem secara berkala.","Mematikan modem saat tidak digunakan dalam waktu lama."],correct:0},
+		{id:24,text:"Berikut ini adalah ciri-ciri kata sandi (password) yang kuat dan tidak mudah ditebak oleh orang lain, kecuali ....", options:["Menggunakan tanggal lahir atau nama sendiri.","Menggunakan kombinasi huruf kapital dan huruf kecil.","Menggunakan kombinasi angka dan simbol.","Menggunakan minimal 8 karakter."],correct:0},
+		{id:25,text:"Alasan terpenting dalam menjaga data pribadi di dunia maya adalah untuk melindungi diri dari penyalahgunaan ............... pribadi oleh pihak yang tidak bertanggung jawab.", options:["Informasi","Perangkat","Jaringan","Aplikasi"],correct:0}
     ];
 
-    let currentQuestions = [];      // 存储 shuffle 之后带 shuffledOptions & shuffledCorrect 的题目
-    let userAnswers = {};           // key: 原始id, value: 选项索引(针对shuffled)
+    let currentQuestions = [];
+    let userAnswers = {};
     let isCheckingAnswers = false;
 
-    // Fisher-Yates 洗牌
     function shuffleArray(arr) {
         for (let i = arr.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
@@ -466,7 +457,6 @@
         return arr;
     }
 
-    // 初始化/重置考试: 随机打乱题目顺序 + 每个题目选项乱序
     function initExam() {
         userAnswers = {};
         isCheckingAnswers = false;
@@ -474,10 +464,8 @@
         if (!container) return;
         container.innerHTML = '';
 
-        // 深拷贝原始题目并打乱题目顺序
         let shuffledQuestions = shuffleArray([...rawQuestions.map(q => ({ ...q }))]);
 
-        // 对每个题目，打乱选项顺序并记录新的正确下标
         currentQuestions = shuffledQuestions.map(q => {
             const optWithOrigIdx = q.options.map((opt, idx) => ({ text: opt, origIdx: idx }));
             const shuffledOpts = shuffleArray([...optWithOrigIdx]);
@@ -495,7 +483,6 @@
         updateProgressBar();
     }
 
-    // 渲染题目（支持<br>内嵌）
     function renderQuestions(questions) {
         const container = document.getElementById('questions-container');
         container.innerHTML = '';
@@ -504,7 +491,6 @@
             const qDiv = document.createElement('div');
             qDiv.className = 'question';
             const displayNumber = idx + 1;
-            // 题目文本保留原有HTML（如<br>标签）
             const titleHtml = `<div class="question-title"><span class="q-num">${displayNumber}</span><span>${question.text}</span></div>`;
             const optionsHtml = question.shuffledOptions.map((opt, optIdx) => {
                 return `<li class="option" data-qid="${question.id}" data-val="${optIdx}">${opt}</li>`;
@@ -513,7 +499,6 @@
             container.appendChild(qDiv);
         });
 
-        // 事件委托处理点击
         if (window._optionHandler) {
             container.removeEventListener('click', window._optionHandler);
         }
@@ -525,7 +510,6 @@
             const val = parseInt(optionEl.getAttribute('data-val'));
             if (isNaN(qid) || isNaN(val)) return;
 
-            // 移除同题目其他选项高亮
             const parentOptions = optionEl.parentElement.querySelectorAll('.option');
             parentOptions.forEach(opt => {
                 opt.classList.remove('selected');
@@ -546,7 +530,6 @@
         if (progressEl) progressEl.style.width = `${percent}%`;
     }
 
-    // 提交并批改
     function submitExam() {
         if (isCheckingAnswers) return;
         const totalQ = currentQuestions.length;
@@ -586,7 +569,6 @@
         resultDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
-    // 高亮正确与错误答案
     function highlightAnswers() {
         isCheckingAnswers = true;
         currentQuestions.forEach(q => {
@@ -606,24 +588,21 @@
                 }
             });
         });
-        // 禁用点击修改
         document.querySelectorAll('.option').forEach(opt => {
             opt.style.cursor = 'default';
         });
     }
 
-    // 重试刷新全部
     function retryExam() {
         isCheckingAnswers = false;
         const resultDiv = document.getElementById('result');
         if (resultDiv) resultDiv.style.display = 'none';
         userAnswers = {};
-        initExam();   // 重新生成顺序与选项乱序
+        initExam();
         updateProgressBar();
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // 绑定按钮事件
     document.addEventListener('DOMContentLoaded', () => {
         initExam();
         const submitBtn = document.getElementById('submit-btn');
